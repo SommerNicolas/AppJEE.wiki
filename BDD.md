@@ -4,9 +4,13 @@
 ## commande sql:
 
 create table project(
+
      id int,
+
      title varchar(100),
+
      description varchar(200)  
+
 );
 create table post(
      id int,
