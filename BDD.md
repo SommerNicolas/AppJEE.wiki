@@ -1,1 +1,32 @@
 ![](https://github.com/SommerNicolas/AppJEE/blob/master/Docs/JEESpring.png)
+
+
+commande sql:
+create table project(
+     id int,
+     title varchar(100),
+     description varchar(200)  
+);
+create table post(
+     id int,
+     title varchar(100),
+     content varchar(250),
+     prjectID int
+);
+create table messages(
+     id int,
+     title varchar(100),
+     message varchar(250),
+     userSenderID int,
+     userReceiverID int
+);
+create table followers(
+     id int,
+     userFollowedID int,
+     userFollowerID int
+);
+create table teams(
+     id int,
+     projectID int,
+     memberID int
+);
