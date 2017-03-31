@@ -13,10 +13,15 @@ create table project(
 
 );
 create table post(
+
      id int,
+
      title varchar(100),
+
      content varchar(250),
+
      prjectID int
+
 );
 
 create table messages(
