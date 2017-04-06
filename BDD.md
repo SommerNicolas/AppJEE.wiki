@@ -3,6 +3,16 @@
 
 ## commande sql:
 
+create table users(
+
+	 id int,
+
+     userName varchar(50),
+
+     email varchar(255)
+
+);
+
 create table project(
 
      id int,
