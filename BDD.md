@@ -30,7 +30,9 @@ create table post(
 
      content varchar(250),
 
-     prjectID int
+     prjectID int,
+
+     restricted bool
 
 );
 
